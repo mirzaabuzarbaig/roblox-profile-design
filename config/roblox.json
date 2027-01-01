@@ -1,0 +1,187 @@
+{
+  "username": "mirzaabuzarbaig",
+  "repository": "mirzaabuzarbaig/mirzaabuzarbaig",
+  "display_name": "MIRZA ABUZAR BAIG",
+  "full_name": "Mirza Abuzar Baig",
+  "role_line": "FULL STACK DEVELOPER | WEB SOLUTIONS & AUTOMATION",
+  "tagline": "Building digital experiences, one solution at a time.",
+  "education": {
+    "degree": "B.Tech Computer Science (Data Science)",
+    "institution": "MLR Institute of Technology, Hyderabad"
+  },
+  "interests": [
+    "Full Stack Development",
+    "Backend Development",
+    "AI Applications",
+    "Automation"
+  ],
+  "github_url": "https://github.com/mirzaabuzarbaig",
+  "issue_url": "https://github.com/mirzaabuzarbaig/mirzaabuzarbaig/issues/new",
+  "optional_contacts": {
+    "linkedin": "",
+    "email": ""
+  },
+  "palette": {
+    "bg_dark": "#15181C",
+    "panel": "#1E2228",
+    "panel_alt": "#262B33",
+    "border": "#363D49",
+    "text": "#F4F7FB",
+    "muted": "#A6B2C3",
+    "emerald": "#00B06F",
+    "emerald_light": "#39D98A",
+    "blue": "#00A2FF",
+    "blue_light": "#5CC8FF",
+    "purple": "#8B5CF6",
+    "purple_light": "#C084FC",
+    "gold": "#F5B700",
+    "gold_light": "#FFD84D",
+    "coral": "#FF5E5B"
+  },
+  "zones": [
+    {
+      "id": "fullstack",
+      "title": "Full Stack Development",
+      "badge": "ZONE 01",
+      "accent": "#00A2FF",
+      "description": "Building responsive interfaces paired with reliable APIs, authentication, and relational databases.",
+      "gif": "assets/roblox/zone-fullstack.gif"
+    },
+    {
+      "id": "web",
+      "title": "Web Solutions",
+      "badge": "ZONE 02",
+      "accent": "#00B06F",
+      "description": "Connecting frontend experiences, REST services, cloud deployments, and practical data flows.",
+      "gif": "assets/roblox/zone-web.gif"
+    },
+    {
+      "id": "automation",
+      "title": "Automation & AI",
+      "badge": "ZONE 03",
+      "accent": "#8B5CF6",
+      "description": "Designing intelligent RAG pipelines, LangGraph agent workflows, and automated software systems.",
+      "gif": "assets/roblox/zone-automation.gif"
+    }
+  ],
+  "projects": [
+    {
+      "id": "voya-ai",
+      "code": "EXPERIENCE 01",
+      "title": "VOYA AI",
+      "description": "An AI-powered travel planning application that helps users plan trips based on destinations, dates, interests and budget.",
+      "tech": ["React", "Python", "Spring Boot", "FastAPI", "PostgreSQL"],
+      "repo_url": "https://github.com/mirzaabuzarbaig/VOYA-AI",
+      "live_url": "https://voya-ai-black.vercel.app",
+      "gif": "assets/roblox/project-voya-ai.gif",
+      "accent": "#00A2FF"
+    },
+    {
+      "id": "agentic-rag",
+      "code": "EXPERIENCE 02",
+      "title": "Agentic RAG Schedule Assistant",
+      "description": "An agentic RAG-based schedule assistant that retrieves and manages schedule information using AI tools.",
+      "tech": ["Python", "Streamlit", "LangGraph", "LangChain", "ChromaDB", "Gemini"],
+      "repo_url": "https://github.com/mirzaabuzarbaig/agentic-rag-schedule-assistant",
+      "live_url": "",
+      "gif": "assets/roblox/project-agentic-rag.gif",
+      "accent": "#8B5CF6"
+    },
+    {
+      "id": "foodforall",
+      "code": "EXPERIENCE 03",
+      "title": "FoodForAll",
+      "description": "A digital ration management platform with beneficiary management, ration issuance, administrative operations and data-driven predictions.",
+      "tech": ["Node.js", "Express", "Python", "Flask", "MySQL"],
+      "repo_url": "https://github.com/mirzaabuzarbaig/FoodForAll",
+      "live_url": "https://food-for-all-two.vercel.app",
+      "gif": "assets/roblox/project-foodforall.gif",
+      "accent": "#00B06F"
+    }
+  ],
+  "inventory": [
+    {
+      "id": "languages",
+      "title": "Languages",
+      "rarity": "GOLD TIER",
+      "accent": "#F5B700",
+      "items": ["Java", "Python", "C", "JavaScript", "SQL", "R"]
+    },
+    {
+      "id": "frontend",
+      "title": "Frontend",
+      "rarity": "BLUE TIER",
+      "accent": "#00A2FF",
+      "items": ["HTML", "CSS", "React", "TypeScript", "Tailwind CSS"]
+    },
+    {
+      "id": "backend",
+      "title": "Backend",
+      "rarity": "EMERALD TIER",
+      "accent": "#00B06F",
+      "items": ["Flask", "Spring Boot", "FastAPI", "REST APIs"]
+    },
+    {
+      "id": "databases",
+      "title": "Databases",
+      "rarity": "PURPLE TIER",
+      "accent": "#8B5CF6",
+      "items": ["MySQL", "PostgreSQL", "ChromaDB"]
+    },
+    {
+      "id": "tools",
+      "title": "Tools",
+      "rarity": "SLATE TIER",
+      "accent": "#38BDF8",
+      "items": ["Git", "GitHub", "VS Code", "IntelliJ IDEA"]
+    }
+  ],
+  "journey": [
+    {
+      "stage": "STAGE 1",
+      "title": "Core Foundations",
+      "detail": "Programming, C, Java, Python, SQL"
+    },
+    {
+      "stage": "STAGE 2",
+      "title": "B.Tech CSE (Data Science)",
+      "detail": "MLR Institute of Technology"
+    },
+    {
+      "stage": "STAGE 3",
+      "title": "Full Stack Builds",
+      "detail": "Web Apps, REST APIs, Databases"
+    },
+    {
+      "stage": "STAGE 4",
+      "title": "AI & Automation",
+      "detail": "RAG, LangGraph, Smart Systems"
+    }
+  ],
+  "achievements": [
+    {
+      "id": "python-udemy",
+      "title": "Python Programming",
+      "issuer": "Udemy",
+      "accent": "#00B06F",
+      "secondary": "#F5B700",
+      "icon": "python"
+    },
+    {
+      "id": "deloitte-analytics",
+      "title": "Data Analytics Job Simulation",
+      "issuer": "Deloitte Australia",
+      "accent": "#00A2FF",
+      "secondary": "#38BDF8",
+      "icon": "chart"
+    },
+    {
+      "id": "git-github",
+      "title": "Git & GitHub Essentials",
+      "issuer": "Version Control Badge",
+      "accent": "#8B5CF6",
+      "secondary": "#C084FC",
+      "icon": "git"
+    }
+  ]
+}

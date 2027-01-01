@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Roblox Studio 3D Renderer</title>
+  <style>
+    html, body { margin: 0; padding: 0; background: #0f172a; overflow: hidden; }
+    canvas { display: block; }
+  </style>
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "/three/build/three.module.js"
+      }
+    }
+  </script>
+</head>
+<body>
+  <canvas id="out"></canvas>
+  <script type="module">
+    import * as THREE from 'three';
+    import { buildHeroScene, buildProfileScene } from '/studio/scenes_hero.js';
+    import { buildZoneFullstack, buildZoneWeb, buildZoneAutomation } from '/studio/scenes_zones.js';
+    import { buildProjectVoya, buildProjectRag, buildProjectFoodForAll } from '/studio/scenes_projects.js';
+    import { buildJourneyScene, buildLobbyScene } from '/studio/scenes_journey.js';
+
+    const BUILDERS = {
+      'hero-world': buildHeroScene,
+      'player-profile': buildProfileScene,
+      'zone-fullstack': buildZoneFullstack,
+      'zone-web': buildZoneWeb,
+      'zone-automation': buildZoneAutomation,
+      'project-voya-ai': buildProjectVoya,
+      'project-agentic-rag': buildProjectRag,
+      'project-foodforall': buildProjectFoodForAll,
+      'journey-map': buildJourneyScene,
+      'contact-lobby': buildLobbyScene,
+    };
+
+    const outCanvas = document.getElementById('out');
+    const outCtx = outCanvas.getContext('2d');
+    const glCanvas = document.createElement('canvas');
+
+    let renderer = null;
+    let current = null;
+
+    window.loadScene = (name) => {
+      const fn = BUILDERS[name];
+      if (!fn) throw new Error('Unknown scene: ' + name);
+      current = fn();
+      const { width, height } = current;
+      outCanvas.width = width;
+      outCanvas.height = height;
+      glCanvas.width = width;
+      glCanvas.height = height;
+      if (renderer) {
+        renderer.dispose();
+      }
+      renderer = new THREE.WebGLRenderer({
+        canvas: glCanvas,
+        antialias: true,
+        preserveDrawingBuffer: true,
+        alpha: false,
+      });
+      renderer.setSize(width, height, false);
+      renderer.setPixelRatio(1);
+      renderer.shadowMap.enabled = true;
+      renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+      renderer.toneMapping = THREE.ACESFilmicToneMapping;
+      renderer.toneMappingExposure = 1.08;
+      return { width, height };
+    };
+
+    window.renderFrame = (u) => {
+      if (!current || !renderer) throw new Error('No scene loaded');
+      current.update(u);
+      renderer.render(current.scene, current.camera);
+      const { width, height } = current;
+      outCtx.clearRect(0, 0, width, height);
+      outCtx.drawImage(glCanvas, 0, 0, width, height);
+      if (current.drawOverlay) {
+        current.drawOverlay(outCtx, width, height, u);
+      }
+      return outCanvas.toDataURL('image/png');
+    };
+
+    window.__READY__ = true;
+  </script>
+</body>
+</html>

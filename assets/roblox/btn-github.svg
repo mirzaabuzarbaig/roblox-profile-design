@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 248 60" width="248" height="60" role="img" aria-label="JOIN ON GITHUB — @mirzaabuzarbaig">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#10D084"/>
+      <stop offset="100%" stop-color="#00995C"/>
+    </linearGradient>
+  </defs>
+  <style>@media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }</style>
+  <rect x="2" y="6" width="244" height="52" rx="14" fill="#005F39"/>
+  <rect x="2" y="2" width="244" height="51" rx="14" fill="url(#bg)" stroke="#0F172A" stroke-width="2.5"/>
+  <rect x="6" y="5" width="236" height="19" rx="10" fill="#FFFFFF" opacity="0.22"/>
+  <g transform="translate(20 12)"><polygon points="10,4 28,16 10,28" fill="#FFFFFF"/></g>
+  <text x="64" y="27" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="900" fill="#FFFFFF" letter-spacing="0.8">JOIN ON GITHUB</text>
+  <text x="64" y="43" font-family="'Cascadia Code', 'Fira Code', Consolas, monospace" font-size="10.2" font-weight="700" fill="#E2F8EE">@mirzaabuzarbaig</text>
+</svg>

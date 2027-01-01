@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 26" width="960" height="26" role="presentation">
+  <defs>
+    <linearGradient id="dl" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#334155" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#00B06F" stop-opacity="0.85"/>
+    </linearGradient>
+    <linearGradient id="dr" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00A2FF" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#334155" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <style>@media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }</style>
+  <rect x="24" y="12" width="220" height="2.2" rx="1" fill="url(#dl)"/>
+  <rect x="716" y="12" width="220" height="2.2" rx="1" fill="url(#dr)"/>
+  <rect x="392" y="7" width="28" height="12" rx="3" fill="#00B06F" opacity="0.95"/><circle cx="400" cy="13" r="2.2" fill="#FFFFFF" opacity="0.35"/><circle cx="412" cy="13" r="2.2" fill="#FFFFFF" opacity="0.35"/><rect x="540" y="7" width="28" height="12" rx="3" fill="#00B06F" opacity="0.95"/><circle cx="548" cy="13" r="2.2" fill="#FFFFFF" opacity="0.35"/><circle cx="560" cy="13" r="2.2" fill="#FFFFFF" opacity="0.35"/><rect x="348" y="7" width="28" height="12" rx="3" fill="#00A2FF" opacity="0.77"/><circle cx="356" cy="13" r="2.2" fill="#FFFFFF" opacity="0.35"/><circle cx="368" cy="13" r="2.2" fill="#FFFFFF" opacity="0.35"/><rect x="584" y="7" width="28" height="12" rx="3" fill="#00A2FF" opacity="0.77"/><circle cx="592" cy="13" r="2.2" fill="#FFFFFF" opacity="0.35"/><circle cx="604" cy="13" r="2.2" fill="#FFFFFF" opacity="0.35"/><rect x="304" y="7" width="28" height="12" rx="3" fill="#8B5CF6" opacity="0.59"/><circle cx="312" cy="13" r="2.2" fill="#FFFFFF" opacity="0.35"/><circle cx="324" cy="13" r="2.2" fill="#FFFFFF" opacity="0.35"/><rect x="628" y="7" width="28" height="12" rx="3" fill="#8B5CF6" opacity="0.59"/><circle cx="636" cy="13" r="2.2" fill="#FFFFFF" opacity="0.35"/><circle cx="648" cy="13" r="2.2" fill="#FFFFFF" opacity="0.35"/><rect x="260" y="7" width="28" height="12" rx="3" fill="#F5B700" opacity="0.41"/><circle cx="268" cy="13" r="2.2" fill="#FFFFFF" opacity="0.35"/><circle cx="280" cy="13" r="2.2" fill="#FFFFFF" opacity="0.35"/><rect x="672" y="7" width="28" height="12" rx="3" fill="#F5B700" opacity="0.41"/><circle cx="680" cy="13" r="2.2" fill="#FFFFFF" opacity="0.35"/><circle cx="692" cy="13" r="2.2" fill="#FFFFFF" opacity="0.35"/>
+  <g transform="translate(480 13)">
+    <polygon points="0,-10 10,0 0,10 -10,0" fill="#F5B700" stroke="#0F172A" stroke-width="2"/>
+    <polygon points="0,-5 5,0 0,5 -5,0" fill="#FFF3B0"/>
+  </g>
+</svg>
